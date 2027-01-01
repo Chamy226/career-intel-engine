@@ -1,5 +1,38 @@
 # Career Intel Engine
 
+Score remote roles, draft a tailored resume, and track each application from one pipeline.
+
+![Career Intel Engine overview](docs/overview.svg)
+
+## Problem
+
+Job search time disappears into scoring, rewriting, and status tracking.
+
+## Method
+
+Ingest a role, score fit, generate an ATS resume, and record the application state.
+
+## Result
+
+A candidate can run the pipeline locally and review scored roles plus generated documents.
+
+| Metric | Value |
+| --- | --- |
+| Live demo | None; local run |
+| Inputs | Role text and a candidate profile |
+| Outputs | Score, resume PDF, application record |
+
+Stack: Python, FastAPI, Groq, Supabase, n8n, Telegram.
+
+```bash
+pip install -r requirements.txt
+uvicorn main:app --host 0.0.0.0 --port 8000
+```
+
+License: MIT.
+
+---
+
 ### Autonomous AI Job Hunter & ATS Resume Tailor
 
 [![Python](https://img.shields.io/badge/Python-3.11+-3776AB?logo=python&logoColor=white)](https://www.python.org/)
